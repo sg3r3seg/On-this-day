@@ -1,0 +1,836 @@
+{
+ "selected": [
+  {
+   "text": "Douglas Engelbart demonstrates the computer mouse and hypertext in a public presentation.",
+   "year": 1968,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Douglas_Engelbart",
+     "normalizedtitle": "Douglas Engelbart",
+     "description": "American inventor and computer scientist",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Douglas_Engelbart"
+      }
+     },
+     "thumbnail": {
+      "source": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='64' height='64' fill='%23d4af37'/></svg>",
+      "width": 64,
+      "height": 64
+     }
+    },
+    {
+     "type": "standard",
+     "title": "Computer_mouse",
+     "normalizedtitle": "Computer mouse",
+     "description": "pointing device",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Computer_mouse"
+      }
+     },
+     "thumbnail": {
+      "source": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='64' height='64' fill='%23d4af37'/></svg>",
+      "width": 64,
+      "height": 64
+     }
+    }
+   ]
+  },
+  {
+   "text": "The First Intifada begins in the Gaza Strip and the West Bank.",
+   "year": 1987,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "First_Intifada",
+     "normalizedtitle": "First Intifada",
+     "description": "Palestinian uprising against Israeli occupation",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/First_Intifada"
+      }
+     },
+     "thumbnail": {
+      "source": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='64' height='64' fill='%23d4af37'/></svg>",
+      "width": 64,
+      "height": 64
+     }
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "text": "Douglas Engelbart demonstrates the computer mouse and hypertext in a public presentation.",
+   "year": 1968,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Douglas_Engelbart",
+     "normalizedtitle": "Douglas Engelbart",
+     "description": "American inventor and computer scientist",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Douglas_Engelbart"
+      }
+     },
+     "thumbnail": {
+      "source": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='64' height='64' fill='%23d4af37'/></svg>",
+      "width": 64,
+      "height": 64
+     }
+    },
+    {
+     "type": "standard",
+     "title": "Computer_mouse",
+     "normalizedtitle": "Computer mouse",
+     "description": "pointing device",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Computer_mouse"
+      }
+     },
+     "thumbnail": {
+      "source": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='64' height='64' fill='%23d4af37'/></svg>",
+      "width": 64,
+      "height": 64
+     }
+    }
+   ]
+  },
+  {
+   "text": "The soap opera Coronation Street premieres on British television.",
+   "year": 1960,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Coronation_Street",
+     "normalizedtitle": "Coronation Street",
+     "description": "British soap opera",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Coronation_Street"
+      }
+     },
+     "thumbnail": {
+      "source": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='64' height='64' fill='%23d4af37'/></svg>",
+      "width": 64,
+      "height": 64
+     }
+    }
+   ]
+  },
+  {
+   "text": "The First Intifada begins in the Gaza Strip and the West Bank.",
+   "year": 1987,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "First_Intifada",
+     "normalizedtitle": "First Intifada",
+     "description": "Palestinian uprising against Israeli occupation",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/First_Intifada"
+      }
+     },
+     "thumbnail": {
+      "source": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='64' height='64' fill='%23d4af37'/></svg>",
+      "width": 64,
+      "height": 64
+     }
+    }
+   ]
+  },
+  {
+   "text": "Smallpox is declared eradicated by a commission of scientists.",
+   "year": 1979,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Smallpox",
+     "normalizedtitle": "Smallpox",
+     "description": "infectious disease",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Smallpox"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Lech Walesa wins the Polish presidential election.",
+   "year": 1990,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Lech_Walesa",
+     "normalizedtitle": "Lech Walesa",
+     "description": "Polish politician",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Lech_Walesa"
+      }
+     },
+     "thumbnail": {
+      "source": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='64' height='64' fill='%23d4af37'/></svg>",
+      "width": 64,
+      "height": 64
+     }
+    }
+   ]
+  },
+  {
+   "text": "Nintendo releases a new game console in Japan.",
+   "year": 1992,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Nintendo",
+     "normalizedtitle": "Nintendo",
+     "description": "Japanese video game company",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Nintendo"
+      }
+     },
+     "thumbnail": {
+      "source": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='64' height='64' fill='%23d4af37'/></svg>",
+      "width": 64,
+      "height": 64
+     }
+    }
+   ]
+  },
+  {
+   "text": "The Olympic football tournament organisers announce the schedule.",
+   "year": 2006,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Football",
+     "normalizedtitle": "Football",
+     "description": "team sport",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Football"
+      }
+     },
+     "thumbnail": {
+      "source": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='64' height='64' fill='%23d4af37'/></svg>",
+      "width": 64,
+      "height": 64
+     }
+    }
+   ]
+  },
+  {
+   "text": "A date from antiquity with a BCE year used to test formatting.",
+   "year": -44,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Ancient_Rome",
+     "normalizedtitle": "Ancient Rome",
+     "description": "ancient civilization",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Ancient_Rome"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 0 used to test pagination and the timeline.",
+   "year": 1500,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_0",
+     "normalizedtitle": "Test Page 0",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 1 used to test pagination and the timeline.",
+   "year": 1507,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_1",
+     "normalizedtitle": "Test Page 1",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_1"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 2 used to test pagination and the timeline.",
+   "year": 1514,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_2",
+     "normalizedtitle": "Test Page 2",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_2"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 3 used to test pagination and the timeline.",
+   "year": 1521,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_3",
+     "normalizedtitle": "Test Page 3",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_3"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 4 used to test pagination and the timeline.",
+   "year": 1528,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_4",
+     "normalizedtitle": "Test Page 4",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_4"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 5 used to test pagination and the timeline.",
+   "year": 1535,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_5",
+     "normalizedtitle": "Test Page 5",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_5"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 6 used to test pagination and the timeline.",
+   "year": 1542,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_6",
+     "normalizedtitle": "Test Page 6",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_6"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 7 used to test pagination and the timeline.",
+   "year": 1549,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_7",
+     "normalizedtitle": "Test Page 7",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_7"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 8 used to test pagination and the timeline.",
+   "year": 1556,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_8",
+     "normalizedtitle": "Test Page 8",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_8"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 9 used to test pagination and the timeline.",
+   "year": 1563,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_9",
+     "normalizedtitle": "Test Page 9",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_9"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 10 used to test pagination and the timeline.",
+   "year": 1570,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_10",
+     "normalizedtitle": "Test Page 10",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_10"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 11 used to test pagination and the timeline.",
+   "year": 1577,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_11",
+     "normalizedtitle": "Test Page 11",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_11"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 12 used to test pagination and the timeline.",
+   "year": 1584,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_12",
+     "normalizedtitle": "Test Page 12",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_12"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 13 used to test pagination and the timeline.",
+   "year": 1591,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_13",
+     "normalizedtitle": "Test Page 13",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_13"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 14 used to test pagination and the timeline.",
+   "year": 1598,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_14",
+     "normalizedtitle": "Test Page 14",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_14"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 15 used to test pagination and the timeline.",
+   "year": 1605,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_15",
+     "normalizedtitle": "Test Page 15",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_15"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 16 used to test pagination and the timeline.",
+   "year": 1612,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_16",
+     "normalizedtitle": "Test Page 16",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_16"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 17 used to test pagination and the timeline.",
+   "year": 1619,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_17",
+     "normalizedtitle": "Test Page 17",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_17"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 18 used to test pagination and the timeline.",
+   "year": 1626,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_18",
+     "normalizedtitle": "Test Page 18",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_18"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 19 used to test pagination and the timeline.",
+   "year": 1633,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_19",
+     "normalizedtitle": "Test Page 19",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_19"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 20 used to test pagination and the timeline.",
+   "year": 1640,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_20",
+     "normalizedtitle": "Test Page 20",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_20"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 21 used to test pagination and the timeline.",
+   "year": 1647,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_21",
+     "normalizedtitle": "Test Page 21",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_21"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 22 used to test pagination and the timeline.",
+   "year": 1654,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_22",
+     "normalizedtitle": "Test Page 22",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_22"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 23 used to test pagination and the timeline.",
+   "year": 1661,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_23",
+     "normalizedtitle": "Test Page 23",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_23"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 24 used to test pagination and the timeline.",
+   "year": 1668,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_24",
+     "normalizedtitle": "Test Page 24",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_24"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 25 used to test pagination and the timeline.",
+   "year": 1675,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_25",
+     "normalizedtitle": "Test Page 25",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_25"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 26 used to test pagination and the timeline.",
+   "year": 1682,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_26",
+     "normalizedtitle": "Test Page 26",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_26"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 27 used to test pagination and the timeline.",
+   "year": 1689,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_27",
+     "normalizedtitle": "Test Page 27",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_27"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 28 used to test pagination and the timeline.",
+   "year": 1696,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_28",
+     "normalizedtitle": "Test Page 28",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_28"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "text": "Filler event number 29 used to test pagination and the timeline.",
+   "year": 1703,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Test_Page_29",
+     "normalizedtitle": "Test Page 29",
+     "description": "test description",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Test_Page_29"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "births": [
+  {
+   "text": "Donny Osmond, American singer and actor, is born.",
+   "year": 1957,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Donny_Osmond",
+     "normalizedtitle": "Donny Osmond",
+     "description": "American singer",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Donny_Osmond"
+      }
+     },
+     "thumbnail": {
+      "source": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='64' height='64' fill='%23d4af37'/></svg>",
+      "width": 64,
+      "height": 64
+     }
+    }
+   ]
+  },
+  {
+   "text": "Hillary Koprowski is born, a scientist who developed an oral polio vaccine.",
+   "year": 1922,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Hilary_Koprowski",
+     "normalizedtitle": "Hilary Koprowski",
+     "description": "Polish virologist",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Hilary_Koprowski"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "deaths": [
+  {
+   "text": "A famous Israeli footballer dies.",
+   "year": 1975,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Example_Player",
+     "normalizedtitle": "Example Player",
+     "description": "Israeli footballer",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Example_Player"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "holidays": [
+  {
+   "text": "A test observance day.",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Observance",
+     "normalizedtitle": "Observance",
+     "description": "annual observance",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Observance"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
