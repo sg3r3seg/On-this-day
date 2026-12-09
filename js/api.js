@@ -123,5 +123,33 @@
     return map;
   }
 
-  g.OTD_API = { getDay, normalize, resolveHebrewTitles, total };
+  const trCache = new Map();
+
+  /** Machine translation EN -> HE for display only; the original text and source link stay untouched. */
+  async function translateToHebrew(text) {
+    if (trCache.has(text)) return trCache.get(text);
+    let out = null;
+    try {
+      const j = await fetchJSON(
+        'https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=he&dt=t&q=' + encodeURIComponent(text),
+        10000
+      );
+      out = (Array.isArray(j && j[0]) ? j[0] : []).map((s) => (s && s[0]) || '').join('').trim();
+    } catch (e) { out = null; }
+    if (!out) {
+      try {
+        const j = await fetchJSON(
+          'https://api.mymemory.translated.net/get?langpair=en|he&q=' + encodeURIComponent(text.slice(0, 480)),
+          10000
+        );
+        const r = j && j.responseData && j.responseData.translatedText;
+        out = r && !/MYMEMORY WARNING|INVALID/i.test(r) && !j.quotaFinished ? r.trim() : null;
+      } catch (e) { out = null; }
+    }
+    if (!out) throw new Error('translate failed');
+    trCache.set(text, out);
+    return out;
+  }
+
+  g.OTD_API = { getDay, normalize, resolveHebrewTitles, translateToHebrew, total };
 })(typeof window !== 'undefined' ? window : globalThis);

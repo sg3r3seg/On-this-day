@@ -20,6 +20,10 @@ def route(r):
         if mode['break']: return r.fulfill(status=500, body='boom')
         if '//he.' in url and not mode['he_available']: return r.fulfill(status=404, body='{}')
         return r.fulfill(status=200, content_type='application/json', headers={'access-control-allow-origin': '*'}, body=json.dumps(FIX))
+    if 'translate.googleapis.com' in url:
+        from urllib.parse import urlparse, parse_qs
+        q = parse_qs(urlparse(url).query)['q'][0]
+        return r.fulfill(status=200, content_type='application/json', headers={'access-control-allow-origin': '*'}, body=json.dumps([[['תרגום: ' + q[:20], q, None, None, 1]], None, 'en']))
     if 'w/api.php' in url:
         body = {'query': {'pages': {'1': {'title': 'Douglas Engelbart', 'langlinks': [{'lang': 'he', '*': 'דאגלס אנגלברט'}]}}}}
         return r.fulfill(status=200, content_type='application/json', headers={'access-control-allow-origin': '*'}, body=json.dumps(body))
@@ -54,12 +58,30 @@ try:
                 if tid == 'timeline': cnt_cards = n; check(pg.locator('.era').count() > 0, f'{name}: timeline has era headings')
                 check((n == min(cnt, 24)) if cnt else pg.locator('.state').count() == 1, f'{name}: tab {tid} renders {n} cards (count {cnt})')
             pg.click('#tab-events')
-            check(pg.locator('#moreBtn').is_visible(), f'{name}: load more visible on events')
+            # translation
+            pg.click('#tab-highlights')
+            first = pg.locator('.card').first
+            orig = first.locator('.card-text').inner_text()
+            first.locator('.tr-btn').click()
+            pg.wait_for_function("document.querySelector('.card .card-text').textContent.startsWith('תרגום')", timeout=5000)
+            check(first.locator('.tr-note').is_visible(), f'{name}: translated card shows machine-translation note')
+            first.locator('.tr-btn').click()
+            check(first.locator('.card-text').inner_text() == orig, f'{name}: toggle restores English original')
+            check(first.locator('a.src').get_attribute('href').startswith('https://en.wikipedia.org/'), f'{name}: source link kept after translating')
+            pg.click('#tab-events')
+            pg.click('#translateAllBtn')
+            pg.wait_for_function("[...document.querySelectorAll('.card .card-text')].every(t=>t.textContent.startsWith('תרגום'))", timeout=8000)
+            check(True, f'{name}: translate-all translates every visible card')
             pg.click('#moreBtn')
-            check(pg.locator('.card').count() > 24, f'{name}: load more appends cards')
+            pg.wait_for_function("[...document.querySelectorAll('.card .card-text')].every(t=>t.textContent.startsWith('תרגום'))", timeout=8000)
+            check(True, f'{name}: cards loaded afterwards are auto-translated')
+            pg.click('#translateAllBtn')
+            pg.wait_for_function("[...document.querySelectorAll('.card .card-text')].every(t=>!t.textContent.startsWith('תרגום'))", timeout=8000)
+            check(True, f'{name}: translate-all toggles back to originals')
             # all card source links are real https links
             bad = pg.evaluate("[...document.querySelectorAll('.card a.src')].filter(a=>!/^https:\\/\\/(en|he)\\.wikipedia\\.org\\//.test(a.href)).length")
             check(bad == 0, f'{name}: every card has a Wikipedia source link')
+            check(pg.locator('.card').count() > 24, f'{name}: load more appended cards')
             # year filter
             pg.fill('#yearInp', '1968'); pg.click('#searchForm button[type=submit]')
             pg.wait_for_selector('.year-chip:not([hidden])')
@@ -98,6 +120,7 @@ try:
             pg.click('#langBtn'); pg.wait_for_selector('.card')
             check(pg.evaluate('document.documentElement.dir') == 'ltr', f'{name}: LTR in English')
             check('December' in pg.inner_text('#dateTitle'), f'{name}: English date title')
+            check(pg.locator('.tr-btn').count() == 0 and not pg.locator('#toolbar').is_visible(), f'{name}: no translate buttons in English UI')
             pg.click('#tab-timeline'); pg.wait_for_selector('.era')
             if name == 'desktop': pg.screenshot(path='/tmp/otd-desktop-en-timeline.png')
             check(pg.evaluate('document.documentElement.scrollWidth <= window.innerWidth + 1'), f'{name}: no horizontal overflow (EN timeline)')

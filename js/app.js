@@ -39,7 +39,8 @@
     res: null,
     shown: PAGE_SIZE,
     token: 0,
-    lastEra: null
+    lastEra: null,
+    autoTranslate: false
   };
 
   /* ---------- tiny DOM helper ---------- */
@@ -191,6 +192,7 @@
     for (let i = 0; i < 6; i++) c.append(h('div', { class: 'skel', 'aria-hidden': 'true' }));
     $('moreBtn').hidden = true;
     $('catNote').hidden = true;
+    $('toolbar').hidden = true;
     $('resultHead').hidden = false;
     $('dateTitle').textContent = fmtDate(state.m, state.d);
     $('dateMeta').textContent = tr('loading');
@@ -203,6 +205,7 @@
     $('tabs').hidden = true;
     $('yearChip').hidden = true;
     $('notice').hidden = true;
+    $('toolbar').hidden = true;
     $('moreBtn').hidden = true;
     $('dateMeta').textContent = '';
     c.append(h('div', { class: 'state' },
@@ -267,6 +270,68 @@
     return tr('eras.c', { n: state.lang === 'he' ? String(n) : ordinalEn(n) });
   }
 
+  function canTranslateItem(item) {
+    return state.lang === 'he' && item.lang === 'en';
+  }
+
+  /** Per-card translate / show-original toggle. The English original is always kept. */
+  function attachTranslator(card, item, textEl, btn) {
+    let translated = null;
+    let on = false;
+    let busy = null;
+    const note = h('span', { class: 'tr-note', text: tr('translateNote'), hidden: true });
+    textEl.after(note);
+
+    function paint() {
+      textEl.textContent = on ? translated : item.text;
+      textEl.setAttribute('lang', on ? 'he' : item.lang);
+      note.hidden = !on;
+      card.classList.toggle('is-translated', on);
+      btn.textContent = on ? tr('showOriginal') : tr('translate');
+      btn.disabled = false;
+    }
+
+    async function set(want) {
+      if (busy) return busy;
+      if (!want) { on = false; paint(); return; }
+      if (translated) { on = true; paint(); return; }
+      btn.disabled = true;
+      btn.textContent = tr('translating');
+      busy = API.translateToHebrew(item.text)
+        .then((out) => { translated = out; on = true; paint(); })
+        .catch(() => { on = false; paint(); toast(tr('translateFail')); })
+        .finally(() => { busy = null; });
+      return busy;
+    }
+
+    btn.addEventListener('click', () => set(!on));
+    card.__setTranslated = set;
+  }
+
+  async function runPool(cards, want) {
+    const queue = cards.slice();
+    const worker = async () => {
+      while (queue.length) {
+        const c = queue.shift();
+        if (c.__setTranslated) await c.__setTranslated(want);
+      }
+    };
+    await Promise.all([worker(), worker(), worker()]);
+  }
+
+  function updateToolbar() {
+    const bar = $('toolbar');
+    const has = state.lang === 'he' && state.res && state.res.lang === 'en' && $('content').querySelector('.card');
+    bar.hidden = !has;
+    if (has) $('translateAllBtn').textContent = state.autoTranslate ? tr('showAllOriginal') : tr('translateAll');
+  }
+
+  async function toggleTranslateAll() {
+    state.autoTranslate = !state.autoTranslate;
+    updateToolbar();
+    await runPool(Array.from($('content').querySelectorAll('.card')), state.autoTranslate);
+  }
+
   function shareIcon() {
     const span = h('span', { 'aria-hidden': 'true' });
     span.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v14"/></svg>';
@@ -290,7 +355,7 @@
     top.append(h('span', { class: 'kind k-' + item.kind, text: tr('kind.' + item.kind) }));
     if (ago) top.append(h('span', { class: 'ago', text: ago }));
 
-    const body = h('div', { class: 'card-body' }, h('p', { class: 'card-text', text: item.text, lang: item.lang }));
+    const body = h('div', { class: 'card-body' }, h('p', { class: 'card-text', text: item.text, lang: item.lang, dir: 'auto' }));
     if (thumbPage) {
       const img = h('img', { class: 'thumb', src: thumbPage.thumb, alt: '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
       img.addEventListener('error', () => img.remove());
@@ -311,7 +376,12 @@
       onclick: () => shareItem(shareText, srcUrl)
     }, shareIcon());
 
-    const card = h('article', { class: 'card', style: '--i:' + (idx % PAGE_SIZE) }, top, body, item.pages.length ? chips : null, h('div', { class: 'card-foot' }, src, share));
+    const textEl = body.querySelector('.card-text');
+    const canTranslate = canTranslateItem(item);
+    const trBtn = canTranslate ? h('button', { class: 'icon-btn tr-btn', type: 'button', text: tr('translate') }) : null;
+    const foot = h('div', { class: 'card-foot' }, src, h('span', { class: 'foot-actions' }, trBtn, share));
+    const card = h('article', { class: 'card', style: '--i:' + (idx % PAGE_SIZE) }, top, body, item.pages.length ? chips : null, foot);
+    if (canTranslate) attachTranslator(card, item, textEl, trBtn);
     return card;
   }
 
@@ -348,6 +418,7 @@
     const to = Math.min(items.length, reset ? PAGE_SIZE : state.shown);
     if (items.length === 0) {
       renderEmpty();
+      updateToolbar();
       $('moreBtn').hidden = true;
       $('catNote').hidden = true;
       return;
@@ -367,6 +438,10 @@
       }
     }
     c.append(frag);
+    updateToolbar();
+    if (state.autoTranslate) {
+      runPool(Array.from(c.querySelectorAll('.card')).filter((x) => x.__setTranslated && !x.classList.contains('is-translated')), true);
+    }
     $('moreBtn').hidden = to >= items.length;
     const note = $('catNote');
     note.hidden = !CATEGORY_TABS.includes(state.tab);
@@ -584,12 +659,14 @@
     $('clearHistory').addEventListener('click', () => { store.set(HISTORY_KEY, '[]'); renderHistory(); });
     $('moreBtn').addEventListener('click', () => { state.shown += PAGE_SIZE; renderList(false); });
     $('shareBtn').addEventListener('click', toggleMenu);
+    $('translateAllBtn').addEventListener('click', toggleTranslateAll);
     document.addEventListener('click', (e) => { if (!$('shareMenu').contains(e.target)) closeMenu(); });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
     $('yearInp').addEventListener('input', (e) => { e.target.value = e.target.value.replace(/\D/g, '').slice(0, 4); });
 
     $('langBtn').addEventListener('click', () => {
       state.lang = state.lang === 'he' ? 'en' : 'he';
+      state.autoTranslate = false;
       store.set(LANG_KEY, state.lang);
       applyLang();
       load(false);

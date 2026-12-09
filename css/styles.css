@@ -274,3 +274,13 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 32px) 40px
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
   .gold-text { animation: none; }
 }
+
+/* ---------- translation ---------- */
+.toolbar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 0 0 14px; }
+.toolbar-note { color: #8a8678; font-size: .82rem; }
+.card-text[dir='auto'] { unicode-bidi: plaintext; }
+.tr-note { display: block; margin-top: 6px; font-size: .74rem; color: #8f8b7f; }
+.tr-btn { color: var(--gold-hi); border-color: var(--line); font-size: .82rem; }
+.tr-btn[disabled] { opacity: .6; cursor: progress; }
+.card.is-translated .card-text { color: var(--gold-hi); }
+.foot-actions { display: inline-flex; align-items: center; gap: 4px; }
